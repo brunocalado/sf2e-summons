@@ -1,0 +1,26 @@
+<section class="picker">
+  {{#if empty}}
+  <div class="sf-empty">{{empty}}</div>
+  {{else}}
+  <label class="sf-search">
+    <i class="fa-solid fa-magnifying-glass" inert></i>
+    <input class="sf-input" type="search" placeholder="{{localize "SF2ESUMMONS.Picker.Search"}}" aria-label="{{localize "SF2ESUMMONS.Picker.Search"}}" autofocus>
+  </label>
+  <div class="creatures">
+    {{#each creatures}}
+    <button type="button" class="creature" data-action="choose" data-value="{{value}}" data-name="{{name}} {{details}}">
+      <img src="{{img}}" alt="" loading="lazy">
+      <span class="name">{{name}}</span>
+      {{#if details}}
+      <span class="level">{{localize "SF2ESUMMONS.Picker.Level" level=level}}</span>
+      <span class="details">{{details}}</span>
+      {{#if numbers}}
+      <span class="details numbers">{{numbers}}</span>
+      {{/if}}
+      <span class="book">{{book}}</span>
+      {{/if}}
+    </button>
+    {{/each}}
+  </div>
+  {{/if}}
+</section>

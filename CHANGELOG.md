@@ -1,0 +1,35 @@
+# Unreleased
+
+- [Breaking][Changed] The module now requires the SF2e Toolkit module, which carries the look.
+- [Added] Summon Animal: casting it opens a list of the creatures it can bring. The player chooses one and places it within range, and it leaves the map when the spell ends.
+- [Added] The other twelve summon spells: Celestial, Construct, Dragon, Elemental, Entity, Fey, Fiend, Giant, Monitor, Plant or Fungus, Robot and Undead.
+- [Added] Summon spells cast by NPCs, and from spell gems and other items. The GM confirms the rank of a spell a player casts from an item.
+- [Added] A reminder at the start of the summoner's turn, only for the GM and the owners of the character, with Sustain and Dismiss buttons.
+- [Added] A sustained summon ends after one minute, and any summon leaves the map at 0 HP.
+- [Added] A character can have at most four summoned minions. A fifth is refused before the list opens.
+- [Added] A Summon again button on the card of a summon that has ended, for the GM only.
+- [Added] Animate Armor, Phantasmal Minion, Junkbot, Illusory Creature, Mislead, Project Image, Holographic Stand-In and Ghostly Carrier, with the statistics of the rules filled in.
+- [Added] The personal minibot of Servoshell and the Homunculus Limb, summoned and put away from the item's card.
+- [Added] Build Sentries, Build Healing Station, Build Shield Generator, Junk Barricade and Surveillance Vision, as objects with the AC, HP and Hardness of the rules.
+- [Added] Markers for Judgment Cannon, Build Booster Ring, Floating Flame, Emoji Armament, Singularity Seed, Liminal Hyperlink, Summon Drift Prophet, Summon Giant Robot and the feats Barricade, Momentum, Singularity, Wormhole and Wormhole Warren.
+- [Added] Light, which shines on the map until the caster rests, and Scouting Eye and Seedpod Surveillance, which their owner sees through.
+- [Added] The Mechanic's turret, which keeps its HP between deployments, and mines, with buttons to deploy, recall, collect, remove and reposition them.
+- [Added] Players can place their own familiars, pets and drones on the map, and take them off, from the Actors tab.
+- [Added] Conjure Junkrod, with a list of the common vehicles that the rank allows.
+- [Added] For GMs, a Summon button on Detach Cluster, Leave Behind, Generate Scamp and Deploy Drone.
+- [Added] An API for macros and other modules, to plan a summon before the cast, check it, carry it out, and list, sustain or dismiss what is on the map. It is documented in API.md.
+- [Changed] The list of creatures, the GM's confirmation of a rank and the Sustain reminder have the look shared by the SF2e modules. The reminder is now a card, and the confirmation's buttons say Allow and Refuse.
+- [Fixed] Summoning a creature that carries an effect of its own, such as the Cloud Skate, no longer stops the effects of the whole world from expiring.
+- [Fixed] A summon that is not Sustained leaves at the end of the summoner's turn, also when it was cast before the fight or the GM is looking at another scene.
+- [Added] Phantasmal Minion, Illusory Creature and Scouting Eye count the ten minutes that the rules allow, and a message says when they are over.
+- [Breaking][Fixed] A player can no longer change the turret or use up the limits of a character they do not own by editing the flags of a token. Dismiss what is on the map from before this update and summon it again: it no longer counts toward the limits, the Mechanic's buttons do not find it, and a turret goes back to the rig with the HP it was deployed with.
+- [Changed] While a creature is being placed, the caster's sheet is minimized and a message says what to do.
+- [Fixed] One press of Escape cancels the placement, and leaves the sheet open. A right click gives up on all the tokens of a spell at once.
+- [Changed] A space that a creature, a Mechanic's turret or a Junk Barricade takes up is no longer refused: a message says so, and a second click uses it.
+- [Fixed] Tiny companions and the Homunculus Limb can be placed in a space that a creature occupies.
+- [Changed] A fifth Light is no longer refused, and a message says that the rules end one of your choice.
+- [Added] A message when Junkbot comes while the caster has another minibot.
+- [Changed] The Sustain reminder also says that a summoned creature cannot cast a spell with a cost, and what happens when it tries one of too high a rank.
+- [Changed] The owner of a summoned creature sees its name and HP bar when the pointer is over it.
+- [Added] The list of creatures shows the AC, HP and Speeds of each one, and its search also finds traits.
+- [Changed] A Sustain reminder shows when it was answered, and its buttons go off when the creature has left.
