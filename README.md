@@ -74,4 +74,10 @@ This product is based on the following game products:
 
 *Starfinder Absalom Station* © 2026 Paizo Inc. Authors: James Beck, Rigby Bendele, Conner Berkheiser, Joseph Blomquist, Anthony Dollinger, Brooke Erickson, Sen H.H.S., Sasha Laranoa Harving, Jenny Jarzabski, Jason Keeley, Derry Luttrell, Marceline Miller, Quinn Murphy, Dave Nelson, Erin Roberts, Kendra Leigh Speedling, Christopher Wasko, Alex White, Shan Wolf, Isis Wozniakowska, and Aras Yazgan.
 
+*Starfinder Guilt of the Grave World Adventure Path* © 2025 Paizo Inc., Author: Michael Bramnik.
+
+*Starfinder Murder in Metal City Deluxe Adventure* © 2025 Paizo Inc., Author: Jenny Jarzabski.
+
+*Starfinder Secrets of the Swarm Adventure Path* © 2026 Paizo Inc. Authors: Kate Baker, Joan Hong, Letterio Mammoliti, Matt Morris, Dennis Muldoon, Emily Parks, and Sam W Tennyson, with Mike Kimmel.
+
 SF2e Summons uses trademarks and/or copyrights owned by Paizo Inc., used under Paizo's Community Use Policy ([paizo.com/licenses/communityuse](https://paizo.com/licenses/communityuse)). We are expressly prohibited from charging you to use or access this content. SF2e Summons is not published, endorsed, or specifically approved by Paizo. For more information about Paizo Inc. and Paizo products, visit [paizo.com](https://paizo.com).
