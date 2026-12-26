@@ -25,8 +25,15 @@ This guide starts with a short first summon. After that, each section covers one
 
 You need Foundry VTT v14 (build 14.371 or later) and the Starfinder 2e system 1.7.2 or later. The module also requires **SF2e Toolkit**, which holds the colours, fonts and chat cards that the SF2e modules share.
 
-1. Install the module, launch your world, open **Manage Modules** and enable **SF2e Summons**. Foundry then asks to enable SF2e Toolkit with it, and lists the other SF2e modules you have installed. Untick the ones you do not want.
-2. Keep a GM connected while you play. Players cannot create tokens on their own, so the GM's Foundry does it for them. In most cases the GM has nothing to click.
+1. In Foundry's setup screen, open **Add-on Modules**, click **Install Module** and paste this link in **Manifest URL**:
+
+```
+https://github.com/brunocalado/sf2e-summons/releases/latest/download/module.json
+```
+
+2. If Foundry does not install SF2e Toolkit with it, install it the same way from its own link, `https://github.com/brunocalado/sf2e-toolkit/releases/latest/download/module.json`.
+3. Launch your world, open **Manage Modules** and enable **SF2e Summons**. Foundry then asks to enable SF2e Toolkit with it, and lists the other SF2e modules you have installed. Untick the ones you do not want.
+4. Keep a GM connected while you play. Players cannot create tokens on their own, so the GM's Foundry does it for them. In most cases the GM has nothing to click.
 
 ## Your first summon
 
@@ -41,6 +48,8 @@ If you close the list or cancel the placement, nothing is lost. The card in the 
 ## Choose a creature
 
 The list has the common creatures of the system's own bestiaries that fit the spell and its rank. Each row shows the level, the size, the traits, the AC, HP and Speeds, and the book. Use the search box to find one by name or by trait.
+
+![The list of creatures for Summon Animal, with the search box on top](picker.webp)
 
 The highest level depends on the rank of the spell:
 
@@ -69,6 +78,8 @@ When a list is empty, it says so and tells you the first rank that has a creatur
 
 The area you can use is highlighted around the caster, up to 120 feet. Click to place, and use right-click or **Escape** to give up.
 
+![The highlighted range around the caster while the player chooses where the creature appears](placement.webp)
+
 A place is refused when:
 
 - it is farther than the range of the spell
@@ -87,6 +98,8 @@ Hold the pointer over a creature of yours to see its name and its HP bar. The ot
 An effect on the caster stands for the spell. When it ends the creature leaves with it, and removing the effect sends the creature away at once.
 
 **Sustain.** The private message at the start of the turn shows how many rounds are left and reminds you of the rules for summoned creatures. **Sustain** keeps the creature until the end of the next turn. If nobody clicks it, the spell ends with that turn. After the click the button says **Sustained** for everybody who got the message, and when the creature has left, both buttons are off. Most of these spells last one minute at most, even if you Sustain them. Where a spell names no maximum, the rules allow ten minutes: a message tells you when they are over, and the creature stays if you Sustain it.
+
+![The private Sustain reminder in the chat, with the rounds left and the Sustain and Dismiss buttons](sustain.webp)
 
 **The creature also leaves when it drops to 0 HP.**
 
@@ -138,6 +151,8 @@ Send the action or feat to chat, and its card has the buttons. The character nee
 | Deploy Turret | **Deploy**, **Recall** | Places the turret within 30 feet, or takes it back to the rig |
 | Reposition Exocortex | **Reposition** | Moves the turret, or a mine |
 | Self-Destruct | **Turret to 0 HP** | Drops the turret to 0 HP |
+
+![The card of Deploy Turret in the chat, with its Deploy button](mechanic.webp)
 
 The turret keeps its damage while it is in the rig. It regains 5 HP at the end of each of your turns there, and is whole again after a rest. At 0 HP it goes back to the rig by itself, and it can't be deployed until it regains some.
 

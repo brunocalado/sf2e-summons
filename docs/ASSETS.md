@@ -6,8 +6,12 @@ redistribution in this module, and it gets its row here in the same commit that 
 
 ## Shipped with the module
 
-Nothing. The fonts come from SF2e Toolkit, the module this one requires, which ships them with their
+No art, icons, fonts or sounds. The fonts come from SF2e Toolkit, the module this one requires, which ships them with their
 licences.
+
+The pictures of the guide, `docs/picker.webp`, `docs/placement.webp`, `docs/sustain.webp` and
+`docs/mechanic.webp`, are screenshots of the module in Foundry. The creature and item art in them comes with
+the sf2e system and belongs to its owners.
 
 ## Referenced, not copied
 
