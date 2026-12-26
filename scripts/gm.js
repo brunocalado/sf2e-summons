@@ -63,15 +63,14 @@ async function confirm({ message, user, summoner, source, rank, tradition, unpro
   const key = [message.id, source, rank, tradition].join("|");
   if ( !confirmations.has(key) ) {
     const spell = fromUuidSync(source).name;  // The name on the card is the player's to write
-    const { escapeHTML } = foundry.utils;
-    const content = game.i18n.localize("SF2ESUMMONS.Confirm.Content", { rank, spell: escapeHTML(spell),
-      user: escapeHTML(user.name), character: escapeHTML(summoner.name) });
-    confirmations.set(key, foundry.applications.api.DialogV2.confirm({
-      classes: [MODULE_ID, TOOLKIT_ID, "sf-window", "themed", "theme-dark"],
-      window: { title: game.i18n.localize("SF2ESUMMONS.Confirm.Title", { spell, rank }) },
-      content: `<p>${content}</p>`,
-      yes: { label: "SF2ESUMMONS.Confirm.Allow", icon: "", class: "sf-btn is-primary" },
-      no: { label: "SF2ESUMMONS.Confirm.Refuse", icon: "", class: "sf-btn" }
+    const text = game.i18n.localize("SF2ESUMMONS.Confirm.Content", { rank, spell, user: user.name,
+      character: summoner.name });
+    confirmations.set(key, game.modules.get(TOOLKIT_ID).api.confirm({
+      module: MODULE_ID,
+      title: game.i18n.localize("SF2ESUMMONS.Confirm.Title", { spell, rank }),
+      text,
+      yes: "SF2ESUMMONS.Confirm.Allow",
+      no: "SF2ESUMMONS.Confirm.Refuse"
     }));
   }
   if ( await confirmations.get(key) ) return;
