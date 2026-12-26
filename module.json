@@ -3,9 +3,9 @@
   "title": "SF2e Summons",
   "description": "Puts on the map the creatures a Starfinder 2e character summons, and takes them off when the spell ends.",
   "version": "0.0.1",
-  "url": "#{URL}#",
-  "manifest": "#{MANIFEST}#",
-  "download": "#{DOWNLOAD}#",
+  "url": "https://github.com/brunocalado/sf2e-summons",
+  "manifest": "https://github.com/brunocalado/sf2e-summons/releases/latest/download/module.json",
+  "download": "https://github.com/brunocalado/sf2e-summons/releases/download/0.0.1/module.zip",
   "compatibility": {
     "minimum": "14.371",
     "verified": "14.371"
@@ -24,7 +24,8 @@
     "requires": [
       {
         "id": "sf2e-toolkit",
-        "type": "module"
+        "type": "module",
+        "manifest": "https://github.com/brunocalado/sf2e-toolkit/releases/latest/download/module.json"
       }
     ]
   },
