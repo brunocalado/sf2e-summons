@@ -1,4 +1,4 @@
-# Unreleased
+# 0.0.1
 
 - [Breaking][Changed] The module now requires the SF2e Toolkit module, which carries the look.
 - [Added] Summon Animal: casting it opens a list of the creatures it can bring. The player chooses one and places it within range, and it leaves the map when the spell ends.
