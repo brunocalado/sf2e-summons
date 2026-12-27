@@ -28,7 +28,7 @@ function effectOf(uuid) {
 }
 
 /**
- * The public functions, described in `API.md`. A summon always needs the card of a cast: without one, any
+ * The public functions, described in `docs/API.md`. A summon always needs the card of a cast: without one, any
  * script on a player's client could ask for a creature that nobody paid for.
  */
 export const api = {

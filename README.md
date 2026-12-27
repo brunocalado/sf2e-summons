@@ -50,7 +50,7 @@ The [user guide](docs/WIKI.md) explains each part, and what to do when something
 
 ## For developers
 
-A script can plan a summon before the spell is cast, carry it out later without opening a window, and list, sustain or dismiss what is on the map. The functions, hooks and flags are in [API.md](API.md).
+A script can plan a summon before the spell is cast, carry it out later without opening a window, and list, sustain or dismiss what is on the map. The functions, hooks and flags are in [docs/API.md](docs/API.md).
 
 The [changelog](CHANGELOG.md) lists what changed in each version.
 

@@ -17,7 +17,7 @@
 - [Added] Players can place their own familiars, pets and drones on the map, and take them off, from the Actors tab.
 - [Added] Conjure Junkrod, with a list of the common vehicles that the rank allows.
 - [Added] For GMs, a Summon button on Detach Cluster, Leave Behind, Generate Scamp and Deploy Drone.
-- [Added] An API for macros and other modules, to plan a summon before the cast, check it, carry it out, and list, sustain or dismiss what is on the map. It is documented in API.md.
+- [Added] An API for macros and other modules, to plan a summon before the cast, check it, carry it out, and list, sustain or dismiss what is on the map. It is documented in docs/API.md.
 - [Changed] The list of creatures, the GM's confirmation of a rank and the Sustain reminder have the look shared by the SF2e modules. The reminder is now a card, and the confirmation's buttons say Allow and Refuse.
 - [Fixed] Summoning a creature that carries an effect of its own, such as the Cloud Skate, no longer stops the effects of the whole world from expiring.
 - [Fixed] A summon that is not Sustained leaves at the end of the summoner's turn, also when it was cast before the fight or the GM is looking at another scene.
